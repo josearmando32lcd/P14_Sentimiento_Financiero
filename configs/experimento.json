@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "validation_fraction": 0.2,
+  "beto": {
+    "model": "dccuchile/bert-base-spanish-wwm-cased",
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 128
+  },
+  "qwen": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "max_length": 512,
+    "max_new_tokens": 8
+  },
+  "bootstrap": 3000
+}
